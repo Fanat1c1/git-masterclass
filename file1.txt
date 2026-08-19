@@ -4,3 +4,4 @@ console.log('block A - feature part 1');
 console.log('block B - feature part 2');
 console.log('amend demo');
 console.log('new feature from feature1 branch');
+console.log('Main branch emergency patch');
